@@ -9,5 +9,6 @@ La planta docente esta compuesta por 30 docentes en cada una de las carreras que
 El alumnado consta de 300 alumnos en las diferentes carreras que tiene la intitución.
 
 
+
 Este documento se presenta como una guía de consulta, con un fin académico.
 
